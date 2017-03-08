@@ -1,6 +1,10 @@
 ## Overview
 
-This repository contains a modified version of DJI Onboard SDK ROS (3.2) that interfaces with software packages developed by the Autonomous Systems Lab of ETH Zurich, such as:
+This repository contains a modified version of DJI Onboard SDK ROS (3.2).
+
+
+
+that interfaces with software packages developed by the Autonomous Systems Lab of ETH Zurich, such as:
 * [MAV MPC controller](https://github.com/ethz-asl/mav_control_rw/tree/devel/dji_m100_linear)
 * [Multi-Sensor Fusion framework](https://github.com/ethz-asl/ethzasl_msf)
 

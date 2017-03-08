@@ -1,1 +1,1 @@
-Welcome to the dji_onboard_sdk_ros wiki!
+Welcome to the ethz-asl/dji_onboard_sdk_ros Wiki!

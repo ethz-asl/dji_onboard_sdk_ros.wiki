@@ -1,4 +1,3 @@
-#Welcome
 <img src="http://oi64.tinypic.com/11rcepi.jpg" width="500" align="right" />
 Welcome to the `ethz-asl/dji_onboard_sdk_ros` Wiki!
 

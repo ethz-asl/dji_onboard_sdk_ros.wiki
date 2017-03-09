@@ -1,4 +1,4 @@
-## More technical documentation
+## Technical Documentation
 
 We provide extensive [technical documentation](http://goo.gl/sgh5C0) on our framework.
 

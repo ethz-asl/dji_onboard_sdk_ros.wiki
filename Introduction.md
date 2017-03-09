@@ -1,6 +1,6 @@
 ## Overview
 
-This repository contains a modified version of [DJI Onboard SDK ROS](https://github.com/dji-sdk/Onboard-SDK-ROS) (3.2). The purpose of these packages is to allow DJI Micro Aerial Vehicle (MAV) platforms to interface easily with generic frameworks for state estimation and control, allowing users to use their own software to communicate with DJI systems. Through this, we hope to increase their usability for practical and research applications, as well as share the knowledge we acquire regarding system identification with the community.
+This repository contains a modified version of [DJI Onboard ROS SDK](https://github.com/dji-sdk/Onboard-SDK-ROS) (3.2). The purpose of these packages is to allow DJI Micro Aerial Vehicle (MAV) platforms to interface easily with generic frameworks for state estimation and control, allowing users to use their own software to communicate with DJI systems. Through this, we hope to increase their usability for practical and research applications, as well as share the knowledge we acquire regarding system identification with the community.
 
 **Features**:
 

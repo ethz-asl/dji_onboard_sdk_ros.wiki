@@ -4,10 +4,10 @@ This repository contains a modified version of [DJI Onboard SDK ROS](https://git
 
 **Features**:
 
-* Increased Baudrate to 921600 bps from 230400 in order to cope with higher IMU publishing and sending virtual command rates (currently 100Hz, previously 50Hz).
-* Ability to send control commands (roll, pitch angles, yaw rate and vertical velocity) directly via serial port to the N1 autopilot (original DJI M100 autopilot) in order to avoid using ROS service calls.
+* **Increased Baudrate** to 921600 bps from 230400 in order to cope with higher IMU publishing and sending virtual command rates (currently 100Hz, previously 50Hz).
+* Ability to send **control** commands (roll, pitch angles, yaw rate and vertical velocity) directly via serial port to the N1 autopilot (original DJI M100 autopilot) in order to avoid using ROS service calls.
    * Note that ROS services should not be used for continuous command data streams as suggested by [ROS communication patterns](http://wiki.ros.org/ROS/Patterns/Communication). (There are various reasons behind this, but most importantly it's a blocking call!).
-* IMU and odometry message publishing (via ROS topics) using the [REP 103](http://www.ros.org/reps/rep-0103.html) and [REP 105](http://www.ros.org/reps/rep-0105.html) guidelines.
+* **IMU and odometry message publishing** (via ROS topics) using the [REP 103](http://www.ros.org/reps/rep-0103.html) and [REP 105](http://www.ros.org/reps/rep-0105.html) guidelines.
 * Fixes to buffer overflow errors.
 * Several further additions, such as deadzone recovery and auto-trim compensation.
 

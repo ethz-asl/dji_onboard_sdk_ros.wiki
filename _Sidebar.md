@@ -3,6 +3,7 @@
 [[Introduction]]
 
 [[System Overview]]
+[[Hardware and Software specs]]
 
 # System Installation
 [[Installation]]

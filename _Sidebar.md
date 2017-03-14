@@ -11,6 +11,9 @@
 # System Installation
 [[Installation]]
 
+# System Calibration
+[[Dynamic system identification]]
+
 # Check points
 [[Check points before flight]]
 

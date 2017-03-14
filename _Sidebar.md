@@ -6,6 +6,8 @@
 
 [[Hardware and Software specs]]
 
+[[Visual-inertial sensor]]
+
 # System Installation
 [[Installation]]
 

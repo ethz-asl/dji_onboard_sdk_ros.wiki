@@ -1,13 +1,16 @@
 This section provides you possible solutions that we have faced while developing DJI M100. Most are software issues (e.g., segmentation fault, or buffer overflow, ..) and we hope this helps you.
 
-1. If you face a Buffer overflow from dji_sdk_node as shown below, the possible work around would be comment out the following two lines from Onboard-SDK-ROS/blob/3.1/dji_sdk/src/modules/dji_sdk_node_mission.cpp
-(line 354-355)
+1. If you face a Buffer overflow from dji_sdk_node as shown below, the possible workaround would be commented out the following two lines from Onboard-SDK-ROS/dji_sdk/src/modules/dji_sdk_node_mission.cpp (line 354-355)
+
+```
 // rosAdapter->setMissionStatusCallback(&DJISDKMission::mission_status_callback, this);
+
 // rosAdapter->setMissionEventCallback(&DJISDKMission::mission_event_callback, this);
+```
 
 Mission status and event callback functions are not being used for controlling M100. We are thus not registering two ros callback functions. Please note that this workaround may affect to other modules and temporal solution.
 
-`
+```
 *** buffer overflow detected ***: /home/flourish/catkin_ws/devel/lib/dji_sdk/dji_sdk_node terminated
 ======= Backtrace: =========
 /lib/x86_64-linux-gnu/libc.so.6(+0x7338f)[0x7f9327fa438f]
@@ -27,4 +30,4 @@ Mission status and event callback functions are not being used for controlling M
 00769000-0076b000 rw-p 00169000 08:05 21368163                           /home/flourish/catkin_ws/devel/.private/dji_sdk/lib/dji_sdk/dji_sdk_node
 0076b000-0076c000 rw-p 00000000 00:00 0 
 007d1000-00835000 rw-p 00000000 00:00 0                                  [heap]
-`
+```

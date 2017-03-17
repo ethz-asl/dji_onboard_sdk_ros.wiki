@@ -52,3 +52,5 @@ More explanations will be here. SysID example.
 ```sh
   $ git clone https://github.com/ethz-asl/mav_system_identification -b DJI_M100_sysID
 ```
+
+## Intel ZR300 visual-inertial sensor driver installation

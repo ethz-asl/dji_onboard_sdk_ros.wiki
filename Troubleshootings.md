@@ -1,6 +1,6 @@
 This section provides you possible solutions that we have faced while developing DJI M100. Most are software issues (e.g., segmentation fault, or buffer overflow, ..) and we hope this helps you.
 
-* If you face a Buffer overflow from dji_sdk_node as shown below, the possible work around would be comment out the following two lines from Onboard-SDK-ROS/blob/3.1/dji_sdk/src/modules/dji_sdk_node_mission.cpp
+1. If you face a Buffer overflow from dji_sdk_node as shown below, the possible work around would be comment out the following two lines from Onboard-SDK-ROS/blob/3.1/dji_sdk/src/modules/dji_sdk_node_mission.cpp
 (line 354-355)
 // rosAdapter->setMissionStatusCallback(&DJISDKMission::mission_status_callback, this);
 // rosAdapter->setMissionEventCallback(&DJISDKMission::mission_event_callback, this);

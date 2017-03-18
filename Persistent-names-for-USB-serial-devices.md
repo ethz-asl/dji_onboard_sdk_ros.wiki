@@ -10,3 +10,5 @@ SUBSYSTEM=="tty", ATTRS{serial}=="AH01NA56", SYMLINK+="autopilot"
 SUBSYSTEM=="tty", ATTRS{serial}=="DJ00EQOP", SYMLINK+="laser_altimeter"
 SUBSYSTEM=="tty", ATTRS{serial}=="0000:00:14.0", SYMLINK+="usb_gps"
 ```
+
+[Source](http://hintshop.ludvig.co.nz/show/persistent-names-usb-serial-devices/)

@@ -3,7 +3,7 @@ This page describes how to assemble the DJI M100 drone. To complete this section
 * DJI M100 ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 1)
 * GPS supporting rod ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 16)
 
-**Steps**:
+### Steps
 
 1. Unbox the DJI M100. :smiley: 
 2. Follow the [DJI M100 assembly tutorial](https://www.youtube.com/watch?v=HjSYI7YOgIs). The final assembled drone should look like this:

@@ -4,21 +4,24 @@
 
 [[System Overview]]
 
-[[Hardware and Software specs]]
+[[Hardware and Software Specs]]
 
-[[Visual-inertial sensor]]
+[[Visual-inertial Sensor]]
+
+# System Assembly
+[[Parts List]]
 
 # System Installation
 [[Installation]]
 
 # System Calibration
-[[Dynamic system identification]]
+[[Dynamic System Identification]]
 
 # Check points
 [[Check points before flight]]
 
 # Further information
 
-[[Further info]]
+[[Further Info]]
 
-[[Troubleshootings]]
+[[Troubleshooting]]

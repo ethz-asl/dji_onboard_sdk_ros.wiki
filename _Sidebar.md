@@ -13,6 +13,8 @@
 
 [[M100 Assembly]]
 
+[[Sensor Mount]]
+
 # System Installation
 [[Installation]]
 

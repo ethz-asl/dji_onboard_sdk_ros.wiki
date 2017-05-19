@@ -1,4 +1,4 @@
-This page describes how to creat the sensor mount unit. To complete this section, you need:
+This page describes how to create the sensor mount unit. To complete this section, you need:
 
 * Intel ZR-300 ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 2)
 * Four vibration absorbers (dampers) ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 8)

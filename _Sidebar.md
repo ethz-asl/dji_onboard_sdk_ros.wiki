@@ -15,6 +15,8 @@
 
 [[Sensor Mount]]
 
+[[PC Mount]]
+
 # System Installation
 [[Installation]]
 

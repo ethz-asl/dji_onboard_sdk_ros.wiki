@@ -31,6 +31,8 @@
 # System Calibration
 [[Dynamic System Identification]]
 
+[[Sensor Calibration]]
+
 # Check points
 [[Check points before flight]]
 

@@ -17,6 +17,8 @@
 
 [[PC Mount]]
 
+[[Serial Wiring]]
+
 # System Installation
 [[Installation]]
 

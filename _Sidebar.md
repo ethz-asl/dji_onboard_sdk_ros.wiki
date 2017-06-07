@@ -31,7 +31,7 @@
 # Usage
 [[Sensor Calibration]]
 
-[[MSF + ROVIO + MPC]]
+[[MPC with MSF and ROVIO]]
 
 [[Dynamic System Identification]]
 

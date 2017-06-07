@@ -45,4 +45,4 @@ Finally, mount the top lid using four M2.5 screws.
 
 **Congratulations! You have just finished building your own MAV. Try to fly manually with the lightbridge 2.**
 If you have flying issues, such as drifting or signal compass errors, try to fix them through an IMU calibration procedure ([DJI guide](http://fromwhereidrone.com/dji-go-app-step-step-guide-every-menu-button/), [calibration tips](https://forum.dji.com/thread-75438-1-1.html)).
-Once you are satisfied with the settings and performance, please proceed to setting up the software packages.
+Once you are satisfied with the settings and performance, please proceed to setting up the [software packages](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Ubuntu-and-ROS).

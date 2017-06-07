@@ -22,7 +22,7 @@
 [[Power System Wiring]]
 
 # System Installation
-[[Installation]]
+[[Ubuntu and ROS]]
 
 # System Calibration
 [[Dynamic System Identification]]

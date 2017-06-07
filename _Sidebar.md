@@ -38,7 +38,7 @@
 # Check points
 [[Check points before flight]]
 
-# Further information
+# Further Information
 
 [[Further Info]]
 

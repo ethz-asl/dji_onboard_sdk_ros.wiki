@@ -107,7 +107,7 @@ $roslaunch realsense_ros/launch/realsense_rovio_test.launch
 
 The rviz visualization tool shows the estimated state as shown:
 
-<p align="center"><img src="http://i.imgur.com/yWp9XCL.png" width="400" /></p>
+<p align="center"><img src="http://i.imgur.com/yWp9XCL.png" width="800" /></p>
 
 Calibration instructions for ROVIO can be found on this page.
 
@@ -122,6 +122,6 @@ $node_manager
 
 The following interface should appear:
 
-<p align="center"><img src="http://i.imgur.com/L9Lgfq9.png" width="400" /></p>
+<p align="center"><img src="http://i.imgur.com/L9Lgfq9.png" width="800" /></p>
 
 More information can be found in the package [documentation](http://fkie.github.io/multimaster_fkie/node_manager.html).

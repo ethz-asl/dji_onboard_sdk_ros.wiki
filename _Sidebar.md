@@ -19,6 +19,8 @@
 
 [[Serial Wiring]]
 
+[[Power System Wiring]]
+
 # System Installation
 [[Installation]]
 

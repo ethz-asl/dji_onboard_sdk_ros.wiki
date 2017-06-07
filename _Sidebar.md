@@ -28,10 +28,12 @@
 
 [[DJI Autopilot]]
 
-# System Calibration
-[[Dynamic System Identification]]
-
+# Usage
 [[Sensor Calibration]]
+
+[[MSF + ROVIO + MPC]]
+
+[[Dynamic System Identification]]
 
 # Check points
 [[Check points before flight]]

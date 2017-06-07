@@ -24,6 +24,10 @@
 # System Installation
 [[Ubuntu and ROS]]
 
+[[Additional Packages]]
+
+[[DJI Autopilot]]
+
 # System Calibration
 [[Dynamic System Identification]]
 

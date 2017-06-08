@@ -18,7 +18,10 @@ Notably, our framework interfaces with software packages developed by the Autono
 
 A description of our system using these elements, can be found [here](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/System-Overview).
 
-**Contributors/Maintainer of this repo**: Inkyu Sa, Marija Popovic, Raghav Khanna. (inkyu.sa@mavt.ethz.ch, marija.popovic@mavt.ethz.ch raghav.khanna@mavt.ethz.ch)  
+**Contributors/Maintainer of this repo**: 
+- Inkyu Sa (inkyu.sa@mavt.ethz.ch)
+- Marija Popovic (marija.popovic@mavt.ethz.ch)
+- Raghav Khanna (raghav.khanna@mavt.ethz.ch)  
 **Affiliation**: Autonomous Systems Lab, ETH Zurich
 
 ## Publications

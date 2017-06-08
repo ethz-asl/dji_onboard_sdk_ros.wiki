@@ -6,7 +6,7 @@ This page describes how to create the power wiring. To complete this section, yo
 * XT30 power connector ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 23)
 * Screws for power box mounting ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 24)
 * Screws for power box top lid mounting ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 25)
-
+## Step
 1. In order to power up the NUC computer, 12V with 3A (around 36W) are needed as benchmarked [here](http://www.anandtech.com/show/10121/intel-nuc6i5syk-skylake-ucff-pc-review/6). We use the XT30 power connector to get 25V (~up to 10A) battery power.
 
 <p align="center"><img src="http://i.imgur.com/R74SPSS.png" width="200" /></p>

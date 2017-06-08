@@ -42,5 +42,5 @@ Now, you can connect the VI-sensor to the NUC using the USB 3.0 cable that comes
 
 <p align="center"><img src="http://i65.tinypic.com/2zekkqo.png" width="400" /></p>
 
-## Acknowledgement
-We would like to express thanks to Dr. Taylor from ASL in providing NUC housing 3D cad model.
+## Acknowledgements
+We would like to thank Dr. Taylor from ASL in providing 3D cad models of NUC computer.

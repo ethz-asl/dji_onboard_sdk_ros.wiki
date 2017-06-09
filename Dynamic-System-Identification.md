@@ -11,13 +11,13 @@ The table below summarizes the inputs and outputs that we need to measure and th
 
 ***
 
-1. **Set-up the N1 autopilot for publishing on-board velocity estimation.**
+**1. Set-up the N1 autopilot for publishing on-board velocity estimation.**
 
 By default, the DJI on-board SDK node publishes IMU messages, whereas vertical velocity requires a setting to be made through the DJI adjustment application, as shown in the figure below. We only enable "Velocity(Ground frame)" at 50Hz. Under-the-hood, IMU and barometer readings are fused by a filter to obtain higher-frequency and more accurate estimates. Unfortunately, this source code in not publicly available.
 
 <p align="center"><img src="http://i.imgur.com/mGDl8Sv.png" width="900" /></p>
 
-2. **Prepare a joypad and plug its USB dongle into the NUC.**
+**2. Prepare a joypad and plug its USB dongle into the NUC.**
 
 Once you run the command below, you will be able to see the published joy topic, as shown below.
 
@@ -58,3 +58,53 @@ Now, you can turn on the motors and check whether your commanded messages are se
 While sending the command through the joypad, you should also hear some vibrating sounds from the motors. If it seems that your commands are not executed, please check your "app_id" and "enc_key" from the ``Onboard_joy_for_systemID.launch`` file.
 
 <p align="center"><img src="http://i.imgur.com/NIsd9Ty.png" width="800" /></p>
+
+**3. Perform manual flights using a joypad and record relevant data for system identification.**
+
+To perform dynamic system identification, we need two sets of data: input and output. The input is our joypad command (``dji_sdk/vc_cmd``) and the outputs are the IMU (``dji_sdk/imu``) and velocity (``dji_sdk/velocity``). A motion capture device (VICON) is unnecessary. The figure below shows the experimental set-up used for this task. The joypad sends virtual RC commands to the NUC, which has a plugged-in bluetooth receiver.
+
+<p align="center"><img src="http://i.imgur.com/T2xA3cg.png" width="400" /></p>
+
+#### Roll and pitch attitude dynamics system identification
+
+An example can be obtained by running the following command. Note that the package does not have to be in your workspace as it is independent from ROS.
+
+``
+$git clone https://github.com/ethz-asl/mav_system_identification -b DJI_M100_sysID
+``
+
+_1. First-order dynamics_
+
+A MATLAB script that estimates the underlying roll and pitch dynamics of the MAV is located in ``~/indigo_catkin_ws/src/mav_system_identification/falcon2_sysID/falcon2_sysid_roll_pitch_onboard.m``. Open MATLAB and run the script. You will be shown 9 figures. As shown below, we collected two datasets (one for training a model and the other for testing it)
+
+<p align="center"><img src="http://i.imgur.com/cTQdUGo.png" width="1000" /></p>
+
+We can see the estimated pitch and roll moments shown below. We use a 1st order model that provides a ~70% fit.
+
+<p align="center"><img src="http://i.imgur.com/414Ul1d.png" width="1000" /></p>
+
+The MATLAB console output also clearly motivates the use of MPC, as indicated below in **bold**:
+
+<pre>
+The roll model is estimated using experiment 1 and validated on data from experiment 2
+The roll model fits the validation data with 77.2798 %
+The pitch model is estimated using experiment 1 and validated on data from experiment 2
+The pitch model fits the validation data with 75.301 %
+Roll estimated transfer function is: 
+ans =
+ 
+  From input "roll_{cmd}" to output "roll":
+   4.349
+  --------
+  s + 3.95
+Continuous-time transfer function.
+roll tau=<b>0.253</b>, gain=<b>1.101</b>
+Pitch estimated transfer function is: 
+ans =
+  From input "pitch_{cmd}" to output "pitch":
+    4.102
+  ---------
+  s + 3.739
+Continuous-time transfer function.
+pitch tau=<b>0.267</b>, gain=<b>1.097</b>
+</pre>

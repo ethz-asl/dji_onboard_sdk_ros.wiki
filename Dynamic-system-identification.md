@@ -1,1 +1,0 @@
-How to perform system identification of M100 using rotors joy node.

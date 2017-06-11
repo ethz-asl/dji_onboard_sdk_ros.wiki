@@ -35,6 +35,8 @@
 
 [[Dynamic System Identification]]
 
+[[Time Synchronization]]
+
 # Check points
 [[Check points before flight]]
 

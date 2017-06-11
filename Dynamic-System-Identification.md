@@ -222,3 +222,5 @@ As example, you can find two files for our test platform, falcon2, at:
 <p align="center"><img src="http://i.imgur.com/mMkEnps.jpg" width="400" /></p>
 
 In our case, this is 2895.3g.
+
+### Congratulations! You have performed full dynamic system identification for your MAV.

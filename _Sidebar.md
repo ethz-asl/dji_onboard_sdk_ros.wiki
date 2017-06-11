@@ -37,6 +37,8 @@
 
 [[Time Synchronization]]
 
+[[First Autonomous Flight: Hover and Step Response]]
+
 # Check points
 [[Check points before flight]]
 

@@ -108,3 +108,117 @@ ans =
 Continuous-time transfer function.
 pitch tau=<b>0.267</b>, gain=<b>1.097</b>
 </pre>
+
+_2. Second-order dynamics_
+
+The second-order dynamics model for the disturbance observed in MPC is estimated in a similar manner. First, change Line 216 in ``falcon2_sysid_roll_pitch_onboard.m`` from ``np=1`` to ``np=2``. This represents the number of poles in a system.
+
+Run the script and you will be able to see the figures below, accompanied by the MATLAB console output.
+
+<p align="center"><img src="http://i.imgur.com/dBGKsmz.png" width="1000" /></p>
+
+<pre>
+The roll model is estimated using experiment 1 and validated on data from experiment 2
+The roll model fits the validation data with 86.2258 %
+The pitch model is estimated using experiment 1 and validated on data from experiment 2
+The pitch model fits the validation data with 87.0233 %
+Roll estimated transfer function is: 
+ans =
+  From input "roll_{cmd}" to output "roll":
+          38.27
+  ---------------------
+  s^2 + 7.287 s + 40.16
+Continuous-time transfer function.
+roll omega=<b>6.337</b>, gain=<b>0.953</b>, <b>damping=0.575</b>
+Pitch estimated transfer function is: 
+ans =
+  From input "pitch_{cmd}" to output "pitch":
+         39.24
+  --------------------
+  s^2 + 6.94 s + 41.45
+Continuous-time transfer function.
+pitch omega=<b>6.438</b>, gain=<b>0.947</b>, damping=<b>0.539</b>
+</pre>
+
+#### Yaw rate dynamics system identification
+
+A MATLAB script that estimates the underlying yaw rate dynamics of the MAV is located in ``~/indigo_catkin_ws/src/mav_system_identification/falcon2_sysID/falcon2_sysID/falcon2_sysid_yaw_rate_onboard.m``. First- and second-order dynamics system identification will be performed, as in the previous sub-section.
+
+_1. First-order dynamics_
+
+Running the script will produce the figures shown below.
+
+<p align="center"><img src="http://i.imgur.com/vAuc8AT.png" width="1000" /></p>
+
+<pre>
+The yawrate model is estimated using experiment 1 and validated on data from experiment 2
+The yawrate model fits the validation data with 75.9647 %
+yawrate estimated transfer function is: 
+ans =
+  From input "yawrate_{cmd}" to output "yawrate":
+    2.689
+  ---------
+  s + 3.111
+Continuous-time transfer function.
+yawrate gain=<b>0.865</b>, tau=<b>0.321</b>
+</pre>
+
+_2. Second-order dynamics_
+
+As in the previous sub-section, the second-order dynamics model of the MPC disturbance observer will be estimated. Change line 144 in ``falcon2_sysid_yaw_rate_onboard.m`` from ``np=1`` to ``np=2``. Run the script.
+
+<p align="center"><img src="http://i.imgur.com/LUZGmsz.png" width="400" /></p>
+
+<pre>
+The yawrate model is estimated using experiment 1 and validated on data from experiment 2
+The yawrate model fits the validation data with 77.9918 %
+yawrate estimated transfer function is: 
+ans =
+  From input "yawrate_{cmd}" to output "yawrate":
+          67.41
+  ---------------------
+  s^2 + 24.82 s + 79.55
+ 
+Continuous-time transfer function.
+yawrate omega=<b>8.919</b>, gain=<b>0.847</b>, damping=<b>1.391</b>
+</pre>
+
+#### Vertical velocity dynamics system identification
+
+Only the first-order dynamics are needed for vertical velocity. The corresponding MATLAB script is located in ``~/indigo_catkin_ws/src/mav_system_identification/falcon2_sysID/falcon2_sysid_height_onboard.m``. Running the script will produce the figures below.
+
+<p align="center"><img src="http://i.imgur.com/lLSCHdR.png" width="1000" /></p>
+
+<pre>
+The thrust model fits the validation data with 79.69 %
+Thrust estimated transfer function is: 
+ans =
+ From input "thrust_{cmd}" to output "thrust":
+    2.594
+  ---------
+  s + 2.199
+ 
+Continuous-time transfer function.
+ 
+thrust gain=<b>1.180</b>, tau=<b>0.455</b>
+</pre>
+
+#### Summary
+
+<p align="center"><img src="http://i.imgur.com/Gaz8eBz.png" width="800" /></p>
+
+These parameters need to be filled in in the MPC set-up files:
+
+* ``~/indigo_catkin_ws/src/mav_control_rw/mav_linear_mpc_m100/resources/linear_mpc_yourMavName.yaml``
+* ``~/indigo_catkin_ws/src/mav_control_rw/mav_disturbance_observer/resources/disturbance_observer_yourMavName.yaml``
+
+As example, you can find two files for our test platform, falcon2, at:
+
+* ``~/indigo_catkin_ws/src/mav_control_rw/mav_linear_mpc_m100/resources/linear_mpc_falcon2.yaml``
+* ``~/indigo_catkin_ws/src/mav_control_rw/mav_disturbance_observer/resources/disturbance_observer_falcon2.yaml``
+
+**4. Finally, measure the total mass of the MAV using a scale.**
+
+<p align="center"><img src="http://i.imgur.com/mMkEnps.jpg" width="400" /></p>
+
+In our case, this is 2895.3g.

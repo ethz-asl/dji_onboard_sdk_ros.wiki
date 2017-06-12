@@ -41,8 +41,8 @@
 
 [[Waypoint Following]]
 
-# Check points
-[[Check points before flight]]
+# Check Points
+[[Check Points Before Flight]]
 
 # Further Information
 

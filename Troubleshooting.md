@@ -72,7 +72,7 @@ log file: /home/falcon2/.ros/log/d97fefe4-33dd-11e7-a038-3413e84bc04e/realsense_
 
 5. **Problem**: It seems that the joypad commands don't reach the autopilot since there are no vibrations heard from the motors, despite changing roll/pitch/thrust commands.
 
-    **Possible workaround**: It seems that permission with the autopilot has not been established fully. Please check your "app_id" and "enc_key" in the ``Onboard_joy_for_systemID.launch`` file.
+**Possible workaround**: It seems that permission with the autopilot has not been established fully. Please check your "app_id" and "enc_key" in the ``Onboard_joy_for_systemID.launch`` file.
 
 6. **Problem**: When running the ``realsense_ros`` package or ``Onboard_exp_with_zr300_rw_indoor_falcon2.launch``:
 
@@ -97,7 +97,7 @@ Thus, there may be some mismatch between the firmware and ``librealsense`` versi
 
 7. **Error**: Even though the NUC has been commanded to turn off via ``sudo poweroff``, ``sudo halt``, etc., it remains running after a while (Ubuntu 14.04 only).
 
-    **Possible workaround**: This is a power management issue you can fix by changing the bios power setting. At boot time, enter theNUC bios, and navigate to the "Power" tab on top. Here, change "Wake on LAN from S4/S5" to "Stay Off" (by default, it is set to "Power On - Normal Boot). The figure below shows this menu for reference:
+**Possible workaround**: This is a power management issue you can fix by changing the bios power setting. At boot time, enter theNUC bios, and navigate to the "Power" tab on top. Here, change "Wake on LAN from S4/S5" to "Stay Off" (by default, it is set to "Power On - Normal Boot). The figure below shows this menu for reference:
 
 <p align="center"><img src="http://i.imgur.com/izsS1ss.png" 
 alt="System diagram" width="900" /></p>

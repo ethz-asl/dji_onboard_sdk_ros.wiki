@@ -39,6 +39,8 @@
 
 [[First Autonomous Flight: Hover and Step Response]]
 
+[[Waypoint Following]]
+
 # Check points
 [[Check points before flight]]
 

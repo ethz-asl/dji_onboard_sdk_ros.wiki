@@ -1,4 +1,4 @@
-## DJI Assistant Setup
+## DJI Assistant setup
 ![](http://drive.google.com/uc?export=view&id=0B-0CTsFowMRVRzhVNG5saFB4eFE)
 Add description here
 

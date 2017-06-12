@@ -46,3 +46,4 @@ alt="Demonstration video" width="600" border="10"/></a></p>
 
 ### Congratulations! You have just finished building your own visual-inertial odometry-aided MAV! ☺
 #### Please keep in mind that the platform is dangerous and requires a certain level of safety regulation. Enjoy the flights and be safe!
+⇒ Any problems? Have a look at our [Troubleshooting](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Troubleshooting) page.

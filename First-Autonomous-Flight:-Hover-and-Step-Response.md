@@ -16,7 +16,7 @@ $roslaunch dji_sdk Onboard_exp_with_zr300_rw_indoor_falcon2.launch
 $ROS_NAMESPACE=yourMavName rosrun keyboard keyboard
 ``
 
-4. Turn on the motors in 'A' mode.
+4. Turn on the motor in 'A' mode.
 
 5. Switch to 'F' mode.
 
@@ -41,3 +41,6 @@ alt="Demonstration video" width="600" border="10"/></a></p>
 <p align="center"><a href="https://www.youtube.com/watch?v=00MRpd3VIMc&feature=youtu.be
 " target="_blank"><img src="http://i.imgur.com/gMF2ruQ.jpg" 
 alt="Demonstration video" width="600" border="10"/></a></p>
+
+### Congratulations! You have just finished building your own visual-inertial odometry-aided MAV! ☺
+#### Please keep in mind that the platform is dangerous and requires a certain level of safety regulation. Enjoy the flights and be safe!

@@ -42,5 +42,4 @@ alt="Demonstration video" width="600" border="10"/></a></p>
 " target="_blank"><img src="http://i.imgur.com/gMF2ruQ.jpg" 
 alt="Demonstration video" width="600" border="10"/></a></p>
 
-### Congratulations! You have just finished building your own visual-inertial odometry-aided MAV! ☺
-#### Please keep in mind that the platform is dangerous and requires a certain level of safety regulation. Enjoy the flights and be safe!
+Having completed the step response tutorial, you can now move on to [waypoint following](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Waypoint-Following).

@@ -6,10 +6,11 @@ This repository contains a modified version of [DJI Onboard ROS SDK](https://git
 
 ### Brief description
 
-This repository presents a complete visual-inertial (VI-) odometry-aided MAV platform that makes use of off-the-shelf elements such as the MAV itself, a computer, and VI-sensor. In addition, a complete documentation is provided which records every step taken to build the MAV. The fundamental idea underlying this project is to contribute to the robotics community by providing our knowledge and skills that we have learned while running this project. Therefore, this project is completely open-source, including software packages, 3D models, and all parts.
+This repository presents a complete visual-inertial (VI-) odometry-aided MAV platform that makes use of off-the-shelf elements such as the device itself, a computer, and VI-sensor. In addition, complete documentation is provided which records every step taken to build the MAV. The fundamental idea underlying this project is to contribute to the robotics community by releasing the knowledge and skills that we have learned while running this project. Therefore, this project is completely open-source; including software packages, 3D models, and all parts.
 
-Researchers can perform their own system identification without a motion capture system. This is important to achieve decent control performance in case some property of the system has changed (e.g., the center of mass or the moment of inertia). An example dataset and code are provided to guide how to do this experiment. The identified dynamics model is utilized within a MPC framework and pose-tracking errors prove that the estimated models are accurate. 
-This package also provides our camera and multi-IMU calibration (intrinsic and extrinsic) example with a commercial VI-sensor and MAV. Visual-odometry estimates making use of the calibration validate that the calibration is precise and correct
+Using our tools, researchers can perform their own system identification without a motion capture system. This is important to achieve decent control performance in case some property of the system has changed (e.g., the center of mass or the moment of inertia). An example dataset and code are provided as guidance on how to do this experiment. The identified dynamics model is utilized within a MPC framework and pose-tracking errors prove that the estimated models are accurate. 
+
+Moreover, this package provides a camera and multi-IMU calibration (intrinsic and extrinsic) example using a commercial VI-sensor and MAV. Visual-odometry estimates making use of the calibration validate that our calibration is precise and correct.
 
 We wish to hear about your feedback in order to improve this project and fix some possible bugs. Please let us know about your developments! - from the [Flourish](flourish-project.eu/) team at ETH ASL.
 

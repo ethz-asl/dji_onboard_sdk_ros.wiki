@@ -20,7 +20,7 @@ $ROS_NAMESPACE=yourMavName rosrun keyboard keyboard
 
 4. Add a "service caller" in rqt (plugin ➜ Services ➜ Service caller) and choose `/yourMavName/visualize_path`. Do not call the service yet.
 
-<p align="center"><img src="http://i.imgur.com/9sNQI5t.png" height="1000"/></p>
+<p align="center"><img src="http://i.imgur.com/9sNQI5t.png" width### ="800"/></p>
 
 (Note: To see the image above in higher resolution, right click and select 'View Image'.)
 

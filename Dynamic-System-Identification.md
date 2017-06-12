@@ -224,4 +224,4 @@ As example, you can find two files for our test platform, falcon2, at:
 In our case, this is 2895.3g.
 
 ### Congratulations! You have performed full dynamic system identification for your MAV.
-You can now move on to performing a [step response](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/First-Autonomous-Flight%3A-Hover-and-Step-Response) in your first autonomous flight.
+⇒ You can now move on to performing a [step response](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/First-Autonomous-Flight%3A-Hover-and-Step-Response) in your first autonomous flight.

@@ -1,4 +1,4 @@
-This page contains a brief description of our DJI Matrice 100 (M100) system set-up using the [MPC controller](https://github.com/ethz-asl/mav_control_rw/tree/devel/dji_m100_linear) and [MSF framework](https://github.com/ethz-asl/ethzasl_msf) packages from ETHZ-ASL with our modified DJI SDK. For simplicity, we use the Vicon motion capture system for state estimation with MSF. This framework allows us to send position or ~~trajectory~~ commands directly to the DJI M100.
+This page contains a brief description of our DJI Matrice 100 (M100) system set-up using the [MPC controller](https://github.com/ethz-asl/mav_control_rw/tree/devel/dji_m100_linear) and [MSF framework](https://github.com/ethz-asl/ethzasl_msf) packages from ETHZ-ASL with our modified DJI SDK. For simplicity, we use the Vicon motion capture system for state estimation with MSF. This framework allows us to send position or trajectory commands directly to the DJI M100.
 
 The following diagram illustrates our set-up. More details can be found in [our work](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Introduction#publications).
 

@@ -24,7 +24,12 @@ You can open the [node_manager](http://wiki.ros.org/node_manager_fkie) to check 
 MSF can then be initialized by call ROS service with the following command.
 Open a terminal on a ground computer.
 ```
-rosservice call /falcon2/pose_sensor_rovio/pose_sensor/initialize_msf_scale 1.0
+rosservice call /yourMavName/pose_sensor_rovio/pose_sensor/initialize_msf_scale 1.0
+```
+or add the following command in dji_sdk Onboard_exp_with_zr300_rw_indoor_falcon2.launch file (line 22). 
+
+```
+<node pkg="rosservice" type="rosservice" name="initializer" args="call --wait /yourMavName/pose_sensor_rovio/pose_sensor/initialize_msf_scale 1.0"/>
 ```
 
 You should see the console output below.

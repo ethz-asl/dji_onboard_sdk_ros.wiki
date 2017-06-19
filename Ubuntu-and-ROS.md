@@ -59,7 +59,7 @@ $git clone https://github.com/ethz-asl/mav_trajectory_generation
 $git clone https://github.com/ethz-asl/geodetic_utils
 $git clone https://github.com/ethz-asl/mav_comm
 $git clone https://github.com/ethz-asl/nlopt
-$git clone https://enddl22@bitbucket.org/enddl22/simple_waypoints_navigator
+$git clone https://github.com/ethz-asl/waypoint_navigator
 ```
 
 4. To build the workspace, run the following command at your catkin workspace root, '~/catkin_ws'

@@ -74,7 +74,7 @@ $sudo cp ./config/99-realsense-libusb.rules /etc/udev/rules.d/
 
 ```
 $cd ~/indigo_catkin_ws/src
-$git clone -b feature/buffer_images_with_imu https://github.com/ethz-asl/realsense_ros
+$git clone -b feature/buffer_images_with_imu https://github.com/ethz-asl/realsense_ros (This is not open source yet)..
 $git clone https://github.com/inkyusa/ze_deps
 $git clone https://github.com/ethz-asl/gflags_catkin
 $git clone https://github.com/ethz-asl/eigen_checks

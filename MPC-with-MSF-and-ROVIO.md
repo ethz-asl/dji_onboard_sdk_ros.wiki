@@ -21,31 +21,11 @@ You can open the [node_manager](http://wiki.ros.org/node_manager_fkie) to check 
 
 3. We provide an MSF configuration file describing measurement noise, measurement delay, and sensor extrinsic configurations (e.g., the transformation between the autopilot IMU and the VI-sensor). This file can be found in ``dji_onboard_sdk_ros/dji_sdk/resources/msf_parameters_vision_realsense-2017-02-26.yaml``. Re-calibration is not necessary as long as sensor configurations remain the same. If you perform your own MSF calibration, please follow the instructions from [Kalibr](https://github.com/ethz-asl/kalibr).
 
-MSF can then be initialized using:
-
+MSF can then be initialized by call ROS service with the following command.
+Open a terminal on a ground computer.
 ```
-$cd ~/indigo_catkin_ws/src
-$git clone https://enddl22@bitbucket.org/enddl22/rqt_copter.git  (still private repo).
-$cd ..
-$catkin build
-$rqt_copter
+rosservice call /falcon2/pose_sensor_rovio/pose_sensor/initialize_msf_scale 1.0
 ```
-
-Type the name of your MAV into the "Copter Namespace" field and click "Apply". You should see the console output below.
-
-```
-Subscribing to falcon2/msf_core/state_out
-Subscribing to falcon2/status
-Subscribing to falcon2/safety_pilot_status
-Subscribing to falcon2/msf_core/odometry
-Subscribing to falcon2/command/current_reference
-Creating service proxy for falcon2/takeoff
-Creating service proxy for falcon2/back_to_position_hold
-```
-
-Then, select the "EKF Init" tab and click the button "Apply" under "Change scale".
-
-<p align="center"><img src="http://i.imgur.com/QZ73M6A.png" width="800" /></p>
 
 You should see the console output below.
 
@@ -75,8 +55,5 @@ You should see the console output below.
 8 : [24-27]     : Quaternion (w,x,y,z) : [0.000321, 0.718, -0.696, -0.0107]
 9 : [28-30]     : Matrix<3, 1>         : [-0.01573   0.0151  -0.0546]
 ```
-Then, select the "State Plots" tab that visualized the MSF state estimation output and ``rviz`` view, as shown in the following two figures, respectively.
-
-<p align="center"><img src="http://i.imgur.com/Sf1LApw.png" width="800" /></p>
-
+Then, use ``rviz`` view to visualize estimated pose as shown in the following figure.
 <p align="center"><img src="http://i.imgur.com/QNvSP7a.png" width="800" /></p>

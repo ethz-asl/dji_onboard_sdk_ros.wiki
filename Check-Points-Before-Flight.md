@@ -4,14 +4,14 @@ Please check autopilot setup whether it sets as shown above.
 
 ## Publishing command pose via rqt
 ![](http://drive.google.com/uc?export=view&id=0B-0CTsFowMRVeTJNZ2JpWGViYlU)
-Add description here
+We need to click the top-left check box to enable topic publishing. Can you echo command pose topic named ```/yourMavName/command/pose```?
 
 ## MSF initialization via ROS service call.
 After initializing MSF using command below
 ```
-rosservice call /falcon2/pose_sensor_rovio/pose_sensor/initialize_msf_scale 1.0
+rosservice call /yourMavName/pose_sensor_rovio/pose_sensor/initialize_msf_scale 1.0
 ```
-Can you echo odometry topic named ```/falcon2/msf_core/odometry``` ? and visualize it through rviz?
+Can you echo odometry topic named ```/yourMavName/msf_core/odometry``` ? and visualize it through rviz?
 Check whether ```state``` tf moves as you move drone.
 
 ## Cautions for using Virtual RC command

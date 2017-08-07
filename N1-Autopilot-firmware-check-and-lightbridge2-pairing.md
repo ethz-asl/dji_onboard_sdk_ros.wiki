@@ -11,8 +11,14 @@ This should look like
 After the upgrade, your lightbridge2 (remote controller) will beep like this.
 https://drive.google.com/open?id=0B-0CTsFowMRVM2lBczZBek01WTQ
 
+It is recommended to plug your phone/tablet to lightbridge 2 via USB for the rest instructions.
+
 You need to pair your rc to the drone. These procedures are addressed in the following document (page 40)
 
 https://dl.djicdn.com/downloads/m100/M100_User_Manual_EN.pdf
 
+The figure below shows the rc pairing button that needs to be pressed over the pairing procedures (It's difficult to find..)
+
 ![rc pair button](https://drive.google.com/uc?export=view&id=0B-0CTsFowMRVTUtxOERWMjBEdHc)
+
+You may need to calibrate your rc after the firmware upgrade (please plug your phone/tabelt into the remote). Please follow instructions displayed on your DJIGO app.

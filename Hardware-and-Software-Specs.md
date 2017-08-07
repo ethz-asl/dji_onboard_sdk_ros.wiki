@@ -1,7 +1,9 @@
 ## Hardware
 * DJI Matrice 100
 > Firmware version:V1.3.1.00 (Release date: 2016.04.13)
-![M100 firmware version](http://drvie.google.com/uc?export=view&id=0B-0CTsFowMRVMXBjZFJsNHpNYmM)
+
+![M100 firmware version](https://drive.google.com/uc?export=view&id=0B-0CTsFowMRVMXBjZFJsNHpNYmM)
+
 PLEASE MAKE SURE THIS VIA DJI ASSISTANT2. Otherwise, our package won't work.
 
 * Intel NUC 5i7RYH (i7-5557U, 3.1GHz, 16GB RAM, SSD)

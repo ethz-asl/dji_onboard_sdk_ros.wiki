@@ -28,7 +28,7 @@
 
 [[Additional Packages]]
 
-[[DJI Autopilot]]
+[[N1 Autopilot]]
 
 # Usage
 [[Sensor Calibration]]

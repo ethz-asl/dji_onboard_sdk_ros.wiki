@@ -21,6 +21,8 @@
 
 [[Power System Wiring]]
 
+[[N1 Autopilot firmware check and lightbridge2 pairing]]
+
 # System Installation
 [[Ubuntu and ROS]]
 

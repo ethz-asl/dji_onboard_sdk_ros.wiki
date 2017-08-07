@@ -4,6 +4,7 @@
 
 PLEASE MAKE SURE THIS VIA DJI ASSISTANT2. Otherwise, our package won't work.
 
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=0B-0CTsFowMRVS21nRzF0aDJPRm8" width="800" /></p>
 <img src=https://drive.google.com/uc?export=view&id=0B-0CTsFowMRVMXBjZFJsNHpNYmM>
 ![M100 firmware version](https://drive.google.com/uc?export=view&id=0B-0CTsFowMRVMXBjZFJsNHpNYmM)
 

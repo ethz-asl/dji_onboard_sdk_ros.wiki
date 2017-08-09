@@ -5,7 +5,7 @@ This page describes how to create the serial wiring. To complete this section, y
 * Short USB Mini B cable ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 18)
 
 ## Step
-1. Connect the FTDI converter ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 11) to the UART cable ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 12). Note that the TXD of the UART cable (yellow) is connected to the TX of the FTDI module, and that the RXD is connected to the TX as shown below. Please double check the connection to ensure you receive messages from the N1 autopilot.
+1. Connect the FTDI converter ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 11) to the UART cable ([Parts List](https://github.com/ethz-asl/dji_onboard_sdk_ros/wiki/Parts-List), ID 12). Note that the TXD of the UART cable (yellow) is connected to the RX of the FTDI module, and that the RXD (red) is connected to the TX as shown below. Please double check the connection to ensure you receive messages from the N1 autopilot.
 
 <p align="center"><img src="http://i.imgur.com/SxTHOLM.png" width="600" /></p>
 

@@ -30,4 +30,4 @@ This page documents all the parts required to follow our tutorial to build your 
 
 **_Total cost_: USD 3233.57** 
 
-<sup>1</sup> You can get 40% discount with developer registration.
+<sup>1</sup> You can get 40% discount with developer registration that we have to create in order to activate DJI's onboard SDK. Otherwise we can't send command to the N1 autopilot. Therefore, we list 40% discounted price in the part list.

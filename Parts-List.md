@@ -18,8 +18,8 @@ This page documents all the parts required to follow our tutorial to build your 
 | 14        | Screws for mounting           |    4 | Head type: Socket Cap, Screw length (excluding head): 4mm, Head diameter: 4.5mm, Head height : 2.5mm, Thread diameter: 2.5mm, Thread pitch: 0.45mm, Allen Key size: 2mm | [webpage](http://www.ebay.com/itm/2-5mm-M2-5-A2-STAINLESS-ALLEN-BOLT-SOCKET-CAP-SCREW-HEX-HEAD-ALLEN-KEY-DIN-912-/321111192676) | 1 |
 | 15        | Screws for sensor mounting    |    2 | Same as above except screw length (excluding head): 10mm | Same as above | 1 |
 | 16        | Carbon fibre rod for GPS module |  1 | To avoid possible interference between onboard computer and GPS reception | [webpage](https://hobbyking.com/en_us/turnigy-h-a-l-carbon-fibre-rod-dia-5mm-x-300mm-2pcs.html?___store=en_us) | 3.06 |
-| 17        | Screws for NUC case mounting    | 12 | M3*8 that comes with M100 |  | $1600 |
-| 18        | Short USB Mini B cable        |    1 | ~10-15cm is suitable length | [webpage](https://www.adafruit.com/product/260) | $1600 |
+| 17        | Screws for NUC case mounting    | 12 | M3*8 that comes with M100 |  | N/A|
+| 18        | Short USB Mini B cable        |    1 | ~10-15cm is suitable length | [webpage](https://www.adafruit.com/product/260) | $4 |
 | 19        | USB 3.0 cable for ZR-300      |    1 | Comes with ZR-300 sensor |  | N/A |
 | 20        | Logitec Gamepad F710          |    1 | For manual piloting while performing system ID | [webpage](https://www.amazon.com/Logitech-940-000117-Gamepad-F710/dp/B0041RR0TW) | 39.99 |
 | 21        | Power case                    |    1 | Home-brewed - [power box case](http://a360.co/2pJI1yN), [top lid](http://a360.co/2pJD9tx), [bottom fix](http://a360.co/2qgZznP) |  | N/A |
